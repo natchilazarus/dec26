@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-11-29",
   "holiday_start": "2026-12-11",
   "holiday_end": "2027-01-05",
   "events": [
@@ -612,8 +612,8 @@
       "age": "Minors permitted in designated club areas with parent/guardian; confirm Parkview Room admission",
       "status": "Confirmed listing",
       "cost": "A$10 at door, including raffle tickets",
-      "note": "Sunday 2–5pm, A$10 at door. Club policy requires continuous parental supervision, excludes level two, gaming and bar areas. Function rooms may require special arrangements for minors; confirm this concert directly on 02 4325 9888. Policy: https://cclc.com.au/about/minors-on-premises/",
-      "verified": "2026-11-28"
+      "note": "Sunday 2–5pm, A$10 at door. Club policy requires continuous parental supervision, excludes level two, gaming and bar areas. Function rooms may require special arrangements for minors; confirm this concert directly on 02 4325 9888. Policy: https://cclc.com.au/about/minors-on-premises/ Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
+      "verified": "2026-11-29"
     },
     {
       "id": "jazz-orpheum-pocket-trio-20261217",
@@ -629,8 +629,8 @@
       "age": "Both ages (confirmed all-ages event)",
       "status": "Confirmed listing",
       "cost": "A$35 per person",
-      "note": "Doors 7:30pm; sets 8pm and 9:10pm, finish 10pm. All ages per event listing; stairs-only access. A$35; inventory not checked.",
-      "verified": "2026-11-28"
+      "note": "Doors 7:30pm; sets 8pm and 9:10pm, finish 10pm. All ages per event listing; stairs-only access. A$35; inventory not checked. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
+      "verified": "2026-11-29"
     },
     {
       "id": "jazz-chatswood-dan-barnett-20261217",
@@ -646,8 +646,8 @@
       "age": "Check under-18 entry policy",
       "status": "Confirmed listing",
       "cost": "Published series prices: adult A$52, concession A$47, under 35 A$42",
-      "note": "17 Dec 7:30pm. Venue index still shows Join wait list; series page says on sale. Under-18 admission and actual inventory unconfirmed. Prices: https://whatson.cityofsydney.nsw.gov.au/events/jazz-at-the-lounge-2026-season",
-      "verified": "2026-11-28"
+      "note": "17 Dec 7:30pm. Venue index still shows Join wait list; series page says on sale. Under-18 admission and actual inventory unconfirmed. Prices: https://whatson.cityofsydney.nsw.gov.au/events/jazz-at-the-lounge-2026-season Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
+      "verified": "2026-11-29"
     },
     {
       "id": "jazz-marrickville-salsa-meets-jazz-20261212",
@@ -663,8 +663,8 @@
       "age": "Both ages (under 18 accompanied by adult)",
       "status": "Confirmed listing",
       "cost": "A$45 + booking fee advance (check checkout price)",
-      "note": "Saturday doors 7pm; show 8pm. Venue calendar confirms Dec 12. All ages welcome accompanied by adult. Ticketing result has inconsistent cached dates, so verify December 12 selected before paying. Camelot Lounge official calendar reconfirmed Saturday 12 Dec 2026, doors listed 7pm. Official venue calendar reconfirmed 12 Dec, 7pm listing; ticket inventory not verified.",
-      "verified": "2026-11-27"
+      "note": "Saturday doors 7pm; show 8pm. Venue calendar confirms Dec 12. All ages welcome accompanied by adult. Ticketing result has inconsistent cached dates, so verify December 12 selected before paying. Camelot Lounge official calendar reconfirmed Saturday 12 Dec 2026, doors listed 7pm. Official venue calendar reconfirmed 12 Dec, 7pm listing; ticket inventory not verified. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
+      "verified": "2026-11-29"
     },
     {
       "id": "jazz-opera-tara-clerkin-20261214",
@@ -918,8 +918,8 @@
       "age": "Both ages; under 18 accompanied by adult",
       "status": "Confirmed listing",
       "cost": "A$34 including booking fee",
-      "note": "Django @ Camelot; doors 7pm, show 8pm. Licensed venue; general admission seating not guaranteed. Buy Tickets displayed; inventory not tested.",
-      "verified": "2026-11-28"
+      "note": "Django @ Camelot; doors 7pm, show 8pm. Licensed venue; general admission seating not guaranteed. Buy Tickets displayed; inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
+      "verified": "2026-11-29"
     },
     {
       "id": "camelot-bump-city-20261230",
@@ -935,8 +935,8 @@
       "age": "Both ages; under 18 accompanied by adult",
       "status": "Confirmed listing",
       "cost": "A$37 including booking fee",
-      "note": "Doors 7pm, show 8pm. Licensed venue; seating not guaranteed. Buy Tickets displayed; inventory not tested.",
-      "verified": "2026-11-28"
+      "note": "Doors 7pm, show 8pm. Licensed venue; seating not guaranteed. Buy Tickets displayed; inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
+      "verified": "2026-11-29"
     },
     {
       "id": "camelot-marsala-20261229",
@@ -952,8 +952,8 @@
       "age": "Both ages; under 18 accompanied by adult",
       "status": "Confirmed listing",
       "cost": "A$41.50 including booking fee",
-      "note": "Doors 7pm, show 8pm. Licensed venue, general admission seating not guaranteed; Buy Tickets displayed, inventory not tested.",
-      "verified": "2026-11-28"
+      "note": "Doors 7pm, show 8pm. Licensed venue, general admission seating not guaranteed; Buy Tickets displayed, inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
+      "verified": "2026-11-29"
     },
     {
       "id": "atomic-spectacular-20261219",
@@ -988,6 +988,23 @@
       "cost": "Free entry",
       "note": "5:30–9:30pm (last entry). Enter via memorial chapel; food available or bring picnic.",
       "verified": "2026-11-28"
+    },
+    {
+      "id": "very-cranky-bear-20261215",
+      "title": "The Very Cranky Bear",
+      "category": "Theatre & shows",
+      "region": "Sydney",
+      "place": "Playhouse, Sydney Opera House",
+      "start": "2026-12-15",
+      "end": "2026-12-23",
+      "description": "55-minute musical adaptation of Nick Bland's picture book, about friendship and empathy.",
+      "link": "https://www.sydneyoperahouse.com/kids-families/very-cranky-bear",
+      "source": "Sydney Opera House official event page",
+      "age": "Ages 3+; both eligible, primarily younger children",
+      "status": "Confirmed listing",
+      "cost": "A$35–55 standard + A$8.95 transaction fee",
+      "note": "10:30am and 12:30pm on listed dates; selected 3pm shows. No performance listed 18 Dec. Live seat inventory not checked.",
+      "verified": "2026-11-29"
     }
   ],
   "change_log": [
@@ -1080,6 +1097,11 @@
       "date": "2026-11-28",
       "type": "Verified and added",
       "details": "Added Marsala, Atomic Spectacular and Mary MacKillop family night. Confirmed accompanied minors and ticket prices for Beliza and Bump City; rechecked Gosford, Chatswood, Orpheum and Opera House jazz listings. Chatswood waitlist and Gosford function-room age policy remain unresolved. No removals."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Research update",
+      "details": "Added The Very Cranky Bear (Opera House, 15–23 Dec, A$35–55). Rechecked seven jazz/live music dates on official calendars; retained previous age and availability cautions. No removals."
     }
   ]
 }
