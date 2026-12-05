@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-12-05",
   "holiday_start": "2026-12-11",
   "holiday_end": "2027-01-05",
   "events": [
@@ -85,8 +85,8 @@
       "age": "Both ages",
       "status": "Confirmed listing",
       "cost": "Free",
-      "note": "",
-      "verified": "2026-11-19"
+      "note": "Current local reporting reconfirms 6–9pm, live band, food stalls, children's activities and fireworks finale: https://coastiesmag.com.au/whats-on-central-coast-nsw/",
+      "verified": "2026-12-05"
     },
     {
       "id": "gosfordnye",
@@ -102,8 +102,8 @@
       "age": "Both ages",
       "status": "Unconfirmed for 2026",
       "cost": "Expected free",
-      "note": "2026 local reporting (Coasties Magazine, 25 November: https://coastiesmag.com.au/whats-on-central-coast-nsw/) advertises free family celebrations 6–9pm with 9pm fireworks on Thursday 31 December 2026. Official general NYE page still shows 2025; current-year official confirmation remains pending. Weather/fire restrictions may affect fireworks.",
-      "verified": "2026-11-26"
+      "note": "Current local reporting (3 December): https://coastiesmag.com.au/whats-on-central-coast-nsw/ reports free celebrations 6–9pm and 9pm fireworks on 31 Dec 2026. Official tourism page still shows 2025; current-year official confirmation pending. Weather/fire restrictions may affect fireworks.",
+      "verified": "2026-12-05"
     },
     {
       "id": "entrancenye",
@@ -119,8 +119,8 @@
       "age": "Both ages",
       "status": "Unconfirmed for 2026",
       "cost": "Expected free",
-      "note": "2026 local reporting (Coasties Magazine, 25 November: https://coastiesmag.com.au/whats-on-central-coast-nsw/) advertises free family celebrations 6–9pm with 9pm fireworks on Thursday 31 December 2026. Official general NYE page still shows 2025; current-year official confirmation remains pending. Weather/fire restrictions may affect fireworks.",
-      "verified": "2026-11-26"
+      "note": "Current local reporting (3 December): https://coastiesmag.com.au/whats-on-central-coast-nsw/ reports free celebrations 6–9pm and 9pm fireworks on 31 Dec 2026. Official tourism page still shows 2025; current-year official confirmation pending. Weather/fire restrictions may affect fireworks.",
+      "verified": "2026-12-05"
     },
     {
       "id": "avoca",
@@ -1005,6 +1005,74 @@
       "cost": "A$35–55 standard + A$8.95 transaction fee",
       "note": "10:30am and 12:30pm on listed dates; selected 3pm shows. No performance listed 18 Dec. Live seat inventory not checked.",
       "verified": "2026-11-29"
+    },
+    {
+      "id": "jazz-lazybones-greasy-chicken-20261217",
+      "title": "The Greasy Chicken Orchestra with Justine Clarke",
+      "category": "Jazz & live music",
+      "region": "Sydney",
+      "place": "Lazybones Lounge, Marrickville",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "description": "Traditional jazz standards and festive songs.",
+      "link": "https://www.moshtix.com.au/v2/event/the-greasy-chicken-orchestra-with-justine-clarke/196249",
+      "source": "Moshtix official ticket page",
+      "age": "Both ages; under 18 must be accompanied",
+      "status": "Confirmed listing",
+      "cost": "A$32.33 adult; accompanied under 18 free; A$1.10 order fee",
+      "note": "Doors 7pm; band 8:30pm. Licensed venue. Ticket categories displayed; inventory not tested.",
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "everglades-nye-20261231",
+      "title": "Alternative New Year's Eve",
+      "category": "Jazz & live music",
+      "region": "Central Coast",
+      "place": "Everglades Showroom, Woy Woy",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "description": "Rock and alternative music including Disney song covers and face painting.",
+      "link": "https://everglades.net.au/events/nye/",
+      "source": "Everglades official event page",
+      "age": "Both ages; all ages explicitly welcomed",
+      "status": "Confirmed listing",
+      "cost": "Price unverified",
+      "note": "Listed 5pm and 5:30pm; music starts 5:30pm. Licensed club; confirm accompaniment rules and inventory.",
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "entrance-elf-20261218",
+      "title": "Christmas Movie Night — Elf",
+      "category": "Movies",
+      "region": "Central Coast",
+      "place": "Memorial Park, The Entrance",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "description": "Outdoor Christmas movie with market and carols from 5pm; film 7pm.",
+      "link": "https://coastiesmag.com.au/whats-on-central-coast-nsw/",
+      "source": "Coasties Magazine; Newcastle Live",
+      "age": "Both ages; PG",
+      "status": "Provisional",
+      "cost": "Reported free",
+      "note": "Current local reports corroborate; official organiser confirmation pending.",
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "coast-window-trail-2026",
+      "title": "Christmas Window Trail",
+      "category": "Christmas & carols",
+      "region": "Central Coast",
+      "place": "Gosford, The Entrance, Wyong, Woy Woy, Terrigal and Toukley",
+      "start": "2026-12-11",
+      "end": "2027-01-04",
+      "description": "Festive shopfront displays across six town centres.",
+      "link": "https://coastiesmag.com.au/whats-on-central-coast-nsw/",
+      "source": "Coasties Magazine; Newcastle Live",
+      "age": "Both ages",
+      "status": "Provisional",
+      "cost": "Reported free",
+      "note": "Reported full run 1 Dec–4 Jan; official current-year confirmation pending.",
+      "verified": "2026-12-05"
     }
   ],
   "change_log": [
@@ -1102,6 +1170,11 @@
       "date": "2026-11-29",
       "type": "Research update",
       "details": "Added The Very Cranky Bear (Opera House, 15–23 Dec, A$35–55). Rechecked seven jazz/live music dates on official calendars; retained previous age and availability cautions. No removals."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "Research update",
+      "details": "Added Greasy Chicken Orchestra, Everglades NYE, and provisional Elf outdoor cinema and Christmas Window Trail. Rechecked local NYE reporting and Christmas Eve carols. No removals; unchecked records retain previous dates."
     }
   ]
 }
