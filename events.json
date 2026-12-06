@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-06",
   "holiday_start": "2026-12-11",
   "holiday_end": "2027-01-05",
   "events": [
@@ -80,13 +80,13 @@
       "start": "2026-12-24",
       "end": "2026-12-24",
       "description": "Christmas Eve carols by the waterfront; scheduled 6–9pm.",
-      "link": "https://www.centralcoastaustralia.com.au/whats-on/45804/carols-in-the-park-presented-by-the-greens-the-entrance/",
-      "source": "Central Coast Australia",
+      "link": "https://jcee.jcentertainment.com.au/carols2026",
+      "source": "JC Entertainment and Events (organiser); Central Coast Australia",
       "age": "Both ages",
       "status": "Confirmed listing",
       "cost": "Free",
-      "note": "Current local reporting reconfirms 6–9pm, live band, food stalls, children's activities and fireworks finale: https://coastiesmag.com.au/whats-on-central-coast-nsw/",
-      "verified": "2026-12-05"
+      "note": "Official organiser confirms 24 Dec 6–9pm, Santa, food trucks, markets, children's activities and fireworks finale. Free, no booking per tourism listing.",
+      "verified": "2026-12-06"
     },
     {
       "id": "gosfordnye",
@@ -323,8 +323,8 @@
       "age": "All ages; designed for ages 3+ (younger audience emphasis)",
       "status": "Confirmed listing",
       "cost": "A$59–98 plus A$8.95 transaction fee",
-      "note": "55 minutes, suitable for all ages; aimed primarily at younger children.",
-      "verified": "2026-11-24"
+      "note": "55 minutes, suitable for all ages; aimed primarily at younger children. Opera House calendar rechecked 6 Dec; date range remains listed; ticket inventory not tested.",
+      "verified": "2026-12-06"
     },
     {
       "id": "goeswrong",
@@ -340,8 +340,8 @@
       "age": "13-year-old; official 10+",
       "status": "Confirmed listing",
       "cost": "Ticketed",
-      "note": "Official recommended age is 10+; not recommended for the 9-year-old.",
-      "verified": "2026-11-19"
+      "note": "Official recommended age is 10+; not recommended for the 9-year-old. Opera House calendar rechecked 6 Dec; date range remains listed; ticket inventory not tested.",
+      "verified": "2026-12-06"
     },
     {
       "id": "domain",
@@ -612,8 +612,8 @@
       "age": "Minors permitted in designated club areas with parent/guardian; confirm Parkview Room admission",
       "status": "Confirmed listing",
       "cost": "A$10 at door, including raffle tickets",
-      "note": "Sunday 2–5pm, A$10 at door. Club policy requires continuous parental supervision, excludes level two, gaming and bar areas. Function rooms may require special arrangements for minors; confirm this concert directly on 02 4325 9888. Policy: https://cclc.com.au/about/minors-on-premises/ Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
-      "verified": "2026-11-29"
+      "note": "Sunday 2–5pm, A$10 at door. Club policy requires continuous parental supervision, excludes level two, gaming and bar areas. Function rooms may require special arrangements for minors; confirm this concert directly on 02 4325 9888. Policy: https://cclc.com.au/about/minors-on-premises/ Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. Organiser calendar rechecked 6 Dec: 3 Jan, 2–5pm, A$10 at door confirmed; Parkview Room minors policy remains unresolved.",
+      "verified": "2026-12-06"
     },
     {
       "id": "jazz-orpheum-pocket-trio-20261217",
@@ -663,8 +663,8 @@
       "age": "Both ages (under 18 accompanied by adult)",
       "status": "Confirmed listing",
       "cost": "A$45 + booking fee advance (check checkout price)",
-      "note": "Saturday doors 7pm; show 8pm. Venue calendar confirms Dec 12. All ages welcome accompanied by adult. Ticketing result has inconsistent cached dates, so verify December 12 selected before paying. Camelot Lounge official calendar reconfirmed Saturday 12 Dec 2026, doors listed 7pm. Official venue calendar reconfirmed 12 Dec, 7pm listing; ticket inventory not verified. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
-      "verified": "2026-11-29"
+      "note": "Saturday doors 7pm; show 8pm. Venue calendar confirms Dec 12. All ages welcome accompanied by adult. Ticketing result has inconsistent cached dates, so verify December 12 selected before paying. Camelot Lounge official calendar reconfirmed Saturday 12 Dec 2026, doors listed 7pm. Official venue calendar reconfirmed 12 Dec, 7pm listing; ticket inventory not verified. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. Official Camelot calendar rechecked 6 Dec: 12 Dec 7pm listing remains; ticket inventory not tested.",
+      "verified": "2026-12-06"
     },
     {
       "id": "jazz-opera-tara-clerkin-20261214",
@@ -680,8 +680,8 @@
       "age": "Both ages (ages 15 and under accompanied)",
       "status": "Confirmed listing",
       "cost": "A$64.90 unreserved standing; A$8.95 transaction fee",
-      "note": "Monday 7pm, doors 6:30pm. Standing-room performance; consider whether a standing late show suits the 9-year-old.",
-      "verified": "2026-11-28"
+      "note": "Monday 7pm, doors 6:30pm. Standing-room performance; consider whether a standing late show suits the 9-year-old. Official Opera House listing rechecked 6 Dec: 14 Dec, Utzon Room, all ages confirmed; inventory not tested.",
+      "verified": "2026-12-06"
     },
     {
       "id": "greatestchristmasshow-icc-20261213",
@@ -1003,8 +1003,8 @@
       "age": "Ages 3+; both eligible, primarily younger children",
       "status": "Confirmed listing",
       "cost": "A$35–55 standard + A$8.95 transaction fee",
-      "note": "10:30am and 12:30pm on listed dates; selected 3pm shows. No performance listed 18 Dec. Live seat inventory not checked.",
-      "verified": "2026-11-29"
+      "note": "10:30am and 12:30pm on listed dates; selected 3pm shows. No performance listed 18 Dec. Live seat inventory not checked. Opera House calendar rechecked 6 Dec; date range remains listed; ticket inventory not tested.",
+      "verified": "2026-12-06"
     },
     {
       "id": "jazz-lazybones-greasy-chicken-20261217",
@@ -1073,6 +1073,57 @@
       "cost": "Reported free",
       "note": "Reported full run 1 Dec–4 Jan; official current-year confirmation pending.",
       "verified": "2026-12-05"
+    },
+    {
+      "id": "jazz-umina-20261216",
+      "title": "Jazz and Blues Night — Ohh Bee Three",
+      "category": "Jazz & live music",
+      "region": "Central Coast",
+      "place": "Ocean Beach Hotel, 259 West Street, Umina Beach",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "description": "Instrumental jazz trio followed by a guest artist.",
+      "link": "https://centralcoastmusicarts.com/events/category/live-music/month/",
+      "source": "Central Coast Music & Arts calendar",
+      "age": "Children permitted with responsible adult per event listing",
+      "status": "Check venue confirmation",
+      "cost": "Not published",
+      "note": "6:30–9:30pm. Licensed hotel; confirm holiday session, admission areas, price and availability directly with venue.",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "jazz-umina-20261223",
+      "title": "Jazz and Blues Night — Ohh Bee Three",
+      "category": "Jazz & live music",
+      "region": "Central Coast",
+      "place": "Ocean Beach Hotel, 259 West Street, Umina Beach",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "description": "Instrumental jazz trio followed by a guest artist.",
+      "link": "https://centralcoastmusicarts.com/events/category/live-music/month/",
+      "source": "Central Coast Music & Arts calendar",
+      "age": "Children permitted with responsible adult per event listing",
+      "status": "Check venue confirmation",
+      "cost": "Not published",
+      "note": "6:30–9:30pm. Licensed hotel; confirm holiday session, admission areas, price and availability directly with venue.",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "jazz-umina-20261230",
+      "title": "Jazz and Blues Night — Ohh Bee Three",
+      "category": "Jazz & live music",
+      "region": "Central Coast",
+      "place": "Ocean Beach Hotel, 259 West Street, Umina Beach",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "description": "Instrumental jazz trio followed by a guest artist.",
+      "link": "https://centralcoastmusicarts.com/events/category/live-music/month/",
+      "source": "Central Coast Music & Arts calendar",
+      "age": "Children permitted with responsible adult per event listing",
+      "status": "Check venue confirmation",
+      "cost": "Not published",
+      "note": "6:30–9:30pm. Licensed hotel; confirm holiday session, admission areas, price and availability directly with venue.",
+      "verified": "2026-12-06"
     }
   ],
   "change_log": [
@@ -1175,6 +1226,11 @@
       "date": "2026-12-05",
       "type": "Research update",
       "details": "Added Greasy Chicken Orchestra, Everglades NYE, and provisional Elf outdoor cinema and Christmas Window Trail. Rechecked local NYE reporting and Christmas Eve carols. No removals; unchecked records retain previous dates."
+    },
+    {
+      "date": "2026-12-06",
+      "type": "Research update",
+      "details": "Added three Umina Jazz and Blues Night dates from regional calendar, pending direct venue confirmation. Rechecked official Christmas Eve carols, Gosford Jazz League, Camelot Salsa Meets Jazz and four Opera House listings. No removals."
     }
   ]
 }
