@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-07",
   "holiday_start": "2026-12-11",
   "holiday_end": "2027-01-05",
   "events": [
@@ -629,8 +629,8 @@
       "age": "Both ages (confirmed all-ages event)",
       "status": "Confirmed listing",
       "cost": "A$35 per person",
-      "note": "Doors 7:30pm; sets 8pm and 9:10pm, finish 10pm. All ages per event listing; stairs-only access. A$35; inventory not checked. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
-      "verified": "2026-11-29"
+      "note": "Doors 7:30pm; sets 8pm and 9:10pm, finish 10pm. All ages per event listing; stairs-only access. A$35; inventory not checked. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. NSW Government listing rechecked 7 Dec: 17 Dec 8–10pm, A$35, family-friendly facilities and bar; performer-specific admission and inventory not freshly verified. https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/orpheum-jazz-lounge",
+      "verified": "2026-12-07"
     },
     {
       "id": "jazz-chatswood-dan-barnett-20261217",
@@ -1054,8 +1054,8 @@
       "age": "Both ages; PG",
       "status": "Provisional",
       "cost": "Reported free",
-      "note": "Current local reports corroborate; official organiser confirmation pending.",
-      "verified": "2026-12-05"
+      "note": "Current local reports corroborate; official organiser confirmation pending. Rechecked 7 Dec against recent local reporting: https://holidayco.au/christmas-new-year-central-coast/ ; direct official event confirmation still pending.",
+      "verified": "2026-12-07"
     },
     {
       "id": "coast-window-trail-2026",
@@ -1071,8 +1071,8 @@
       "age": "Both ages",
       "status": "Provisional",
       "cost": "Reported free",
-      "note": "Reported full run 1 Dec–4 Jan; official current-year confirmation pending.",
-      "verified": "2026-12-05"
+      "note": "Reported full run 1 Dec–4 Jan; official current-year confirmation pending. Rechecked 7 Dec against recent local reporting: https://holidayco.au/christmas-new-year-central-coast/ ; direct official event confirmation still pending.",
+      "verified": "2026-12-07"
     },
     {
       "id": "jazz-umina-20261216",
@@ -1231,6 +1231,11 @@
       "date": "2026-12-06",
       "type": "Research update",
       "details": "Added three Umina Jazz and Blues Night dates from regional calendar, pending direct venue confirmation. Rechecked official Christmas Eve carols, Gosford Jazz League, Camelot Salsa Meets Jazz and four Opera House listings. No removals."
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Research update",
+      "details": "Rechecked Elf, Christmas Window Trail and Orpheum Jazz Lounge. Retained uncertainty flags and all existing records; no additions or removals."
     }
   ]
 }
