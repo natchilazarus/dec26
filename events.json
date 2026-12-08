@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-08",
   "holiday_start": "2026-12-11",
   "holiday_end": "2027-01-05",
   "events": [
@@ -646,8 +646,8 @@
       "age": "Check under-18 entry policy",
       "status": "Confirmed listing",
       "cost": "Published series prices: adult A$52, concession A$47, under 35 A$42",
-      "note": "17 Dec 7:30pm. Venue index still shows Join wait list; series page says on sale. Under-18 admission and actual inventory unconfirmed. Prices: https://whatson.cityofsydney.nsw.gov.au/events/jazz-at-the-lounge-2026-season Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
-      "verified": "2026-11-29"
+      "note": "17 Dec 7:30pm. Venue index still shows Join wait list; series page says on sale. Under-18 admission and actual inventory unconfirmed. Prices: https://whatson.cityofsydney.nsw.gov.au/events/jazz-at-the-lounge-2026-season Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. 8 Dec: Artist management season announcement confirms 17 Dec 7:30pm with Nicki Parrott; current gig guide corroborates date. Waitlist and minors admission remain unresolved. https://www.cinqueartistmanagement.com/wp-content/uploads/2024/08/JATL-2026-MR-for-immediate-release-March2026-v2-1.pdf",
+      "verified": "2026-12-08"
     },
     {
       "id": "jazz-marrickville-salsa-meets-jazz-20261212",
@@ -663,8 +663,8 @@
       "age": "Both ages (under 18 accompanied by adult)",
       "status": "Confirmed listing",
       "cost": "A$45 + booking fee advance (check checkout price)",
-      "note": "Saturday doors 7pm; show 8pm. Venue calendar confirms Dec 12. All ages welcome accompanied by adult. Ticketing result has inconsistent cached dates, so verify December 12 selected before paying. Camelot Lounge official calendar reconfirmed Saturday 12 Dec 2026, doors listed 7pm. Official venue calendar reconfirmed 12 Dec, 7pm listing; ticket inventory not verified. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. Official Camelot calendar rechecked 6 Dec: 12 Dec 7pm listing remains; ticket inventory not tested.",
-      "verified": "2026-12-06"
+      "note": "Saturday doors 7pm; show 8pm. Venue calendar confirms Dec 12. All ages welcome accompanied by adult. Ticketing result has inconsistent cached dates, so verify December 12 selected before paying. Camelot Lounge official calendar reconfirmed Saturday 12 Dec 2026, doors listed 7pm. Official venue calendar reconfirmed 12 Dec, 7pm listing; ticket inventory not verified. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. Official Camelot calendar rechecked 6 Dec: 12 Dec 7pm listing remains; ticket inventory not tested. 8 Dec: Organiser Sticky Tickets calendar reconfirms 12 Dec 7pm, Havana Christmas special; inventory not checked. https://www.stickytickets.com.au/camelot/events",
+      "verified": "2026-12-08"
     },
     {
       "id": "jazz-opera-tara-clerkin-20261214",
@@ -918,8 +918,8 @@
       "age": "Both ages; under 18 accompanied by adult",
       "status": "Confirmed listing",
       "cost": "A$34 including booking fee",
-      "note": "Django @ Camelot; doors 7pm, show 8pm. Licensed venue; general admission seating not guaranteed. Buy Tickets displayed; inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
-      "verified": "2026-11-29"
+      "note": "Django @ Camelot; doors 7pm, show 8pm. Licensed venue; general admission seating not guaranteed. Buy Tickets displayed; inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. 8 Dec: Current secondary gig guides corroborate date; official ticket inventory and admission not freshly checked. https://thursdaynights.com.au/venues/camelot-lounge-marrickville/",
+      "verified": "2026-12-08"
     },
     {
       "id": "camelot-bump-city-20261230",
@@ -935,8 +935,8 @@
       "age": "Both ages; under 18 accompanied by adult",
       "status": "Confirmed listing",
       "cost": "A$37 including booking fee",
-      "note": "Doors 7pm, show 8pm. Licensed venue; seating not guaranteed. Buy Tickets displayed; inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
-      "verified": "2026-11-29"
+      "note": "Doors 7pm, show 8pm. Licensed venue; seating not guaranteed. Buy Tickets displayed; inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. 8 Dec: Current secondary gig guides corroborate date; official ticket inventory and admission not freshly checked. https://thursdaynights.com.au/venues/camelot-lounge-marrickville/",
+      "verified": "2026-12-08"
     },
     {
       "id": "camelot-marsala-20261229",
@@ -952,8 +952,8 @@
       "age": "Both ages; under 18 accompanied by adult",
       "status": "Confirmed listing",
       "cost": "A$41.50 including booking fee",
-      "note": "Doors 7pm, show 8pm. Licensed venue, general admission seating not guaranteed; Buy Tickets displayed, inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed.",
-      "verified": "2026-11-29"
+      "note": "Doors 7pm, show 8pm. Licensed venue, general admission seating not guaranteed; Buy Tickets displayed, inventory not tested. Official organiser/venue calendar rechecked 29 Nov; live ticket inventory and any unresolved age restrictions not independently confirmed. 8 Dec: Current secondary gig guides corroborate date; official ticket inventory and admission not freshly checked. https://thursdaynights.com.au/venues/camelot-lounge-marrickville/",
+      "verified": "2026-12-08"
     },
     {
       "id": "atomic-spectacular-20261219",
@@ -1236,6 +1236,11 @@
       "date": "2026-12-07",
       "type": "Research update",
       "details": "Rechecked Elf, Christmas Window Trail and Orpheum Jazz Lounge. Retained uncertainty flags and all existing records; no additions or removals."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Research update",
+      "details": "Rechecked five jazz listings: Salsa Meets Jazz organiser calendar, Dan Barnett artist management announcement and three Camelot dates via secondary guides. No new confirmed family events or removals. Age and inventory cautions retained; other listings not freshly checked."
     }
   ]
 }
