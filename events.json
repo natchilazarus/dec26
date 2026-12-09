@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-12-08",
+  "last_verified": "2026-12-09",
   "holiday_start": "2026-12-11",
   "holiday_end": "2027-01-05",
   "events": [
@@ -29,13 +29,13 @@
       "start": "2026-12-14",
       "end": "2026-12-16",
       "description": "Walk-through live Christmas story with scenes, performers and festive atmosphere.",
-      "link": "https://centralcoastroadtobethlehem.org/when-where/",
-      "source": "Road to Bethlehem",
+      "link": "https://events.humanitix.com/2026-road-to-bethlehem/tickets",
+      "source": "Road to Bethlehem official organiser and Humanitix",
       "age": "Both ages",
       "status": "Confirmed listing",
-      "cost": "Free; reserve tickets",
-      "note": "Official ticket release expected from 1 December 2026.",
-      "verified": "2026-11-19"
+      "cost": "Free; online or same-night door tickets",
+      "note": "Gates 5:45pm; tours every 10 minutes from 6:20pm. Tickets required for ages over 2. Humanitix listing retrieved 9 Dec shows early online sessions sold out; remaining online sessions: Mon 8:20/8:30/8:40pm (4/27/28 tickets), Tue 8:20/8:30/8:40pm (29/36/40), Wed 8:30/8:40pm (26/40). Inventory can change. Organiser advertises approximately 800 walk-up tickets nightly, subject to capacity; first two sessions online only. https://centralcoastroadtobethlehem.org/tickets/",
+      "verified": "2026-12-09"
     },
     {
       "id": "wyongshow",
@@ -1241,6 +1241,11 @@
       "date": "2026-12-08",
       "type": "Research update",
       "details": "Rechecked five jazz listings: Salsa Meets Jazz organiser calendar, Dan Barnett artist management announcement and three Camelot dates via secondary guides. No new confirmed family events or removals. Age and inventory cautions retained; other listings not freshly checked."
+    },
+    {
+      "date": "2026-12-09",
+      "type": "Availability update",
+      "details": "Road to Bethlehem official booking link, gate time and remaining online sessions updated; early sessions sold out online, walk-up allocation advertised. No additions or removals; other records unchanged."
     }
   ]
 }
