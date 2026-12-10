@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-10",
   "holiday_start": "2026-12-11",
   "holiday_end": "2027-01-05",
   "events": [
@@ -1124,6 +1124,40 @@
       "cost": "Not published",
       "note": "6:30–9:30pm. Licensed hotel; confirm holiday session, admission areas, price and availability directly with venue.",
       "verified": "2026-12-06"
+    },
+    {
+      "id": "gosford-waterfront-carnival-20261218",
+      "title": "Gosford Waterfront Carnival",
+      "category": "Lights & rides",
+      "region": "Central Coast",
+      "place": "Gosford City Park, Dane Drive, Gosford",
+      "start": "2026-12-18",
+      "end": "2027-01-05",
+      "description": "Summer carnival with dodgems, carousel, thrill rides, games and food.",
+      "link": "https://www.centralcoastaustralia.com.au/whats-on/46087/gosford-waterfront-carnival-back-this-summer/",
+      "source": "Central Coast Australia event listing naming Goldenway Amusements",
+      "age": "Both ages; individual ride height restrictions apply",
+      "status": "Check venue confirmation",
+      "cost": "Free entry and parking; ride coupons A$4 each, 15 for A$58, 30 for A$112",
+      "note": "Listed 18 Dec–24 Jan, nightly 6–10pm, closed Christmas Day. Wednesday wristband A$55 for 6:30–8:30pm excluding Slingshot. Current-year official ticket checkout not verified; previous-year ticket page expired. Confirm with organiser 0404 724 033.",
+      "verified": "2026-12-10"
+    },
+    {
+      "id": "jazz-vespers-sydney-20261216",
+      "title": "Christmas Jazz Vespers — Ruby Jarman & Band",
+      "category": "Jazz & live music",
+      "region": "Sydney",
+      "place": "St Stephen's Uniting Church, 197 Macquarie Street, Sydney",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "description": "Prayer and reflection with live jazz in the church worship centre.",
+      "link": "https://www.ssms.org.au/jazz.html",
+      "source": "Official church regular worship schedule; SydneyJazz gig guide",
+      "age": "Likely suitable for both ages with parent; event-specific age policy not published",
+      "status": "Check venue confirmation",
+      "cost": "Free; optional offering",
+      "note": "6–7pm. Official church schedule confirms first and third Wednesday Jazz Vespers and no charge; current gig guide lists Ruby Jarman on 16 Dec. Church worship setting, not advertised as licensed club; specific holiday session and admission not independently confirmed.",
+      "verified": "2026-12-10"
     }
   ],
   "change_log": [
@@ -1246,6 +1280,11 @@
       "date": "2026-12-09",
       "type": "Availability update",
       "details": "Road to Bethlehem official booking link, gate time and remaining online sessions updated; early sessions sold out online, walk-up allocation advertised. No additions or removals; other records unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Research update",
+      "details": "Added Gosford Waterfront Carnival; Christmas Jazz Vespers — Ruby Jarman & Band. Both retain uncertainty flags. No removals; other records retain previous verification dates."
     }
   ]
 }
